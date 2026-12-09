@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-01T09:05:55+08:00",
-  "collected_date": "2026-12-01",
+  "collected_at": "2026-12-09T08:57:15+08:00",
+  "collected_date": "2026-12-09",
   "source_name": "权益比价（daichongbijia.com）",
   "sources": [
     {
@@ -45,7 +45,7 @@
       "delivery": "充自己账号",
       "note": "请只提供公开 ID，不要提供 Token/Session/Cookie；原账号升级；请只提供公开账号信息 / 按订单页，不要提供 Token/Session/Cookie",
       "quote_date": "2026-11-21",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/chatgpt/"
     },
     {
@@ -60,7 +60,7 @@
       "delivery": "充自己账号",
       "note": "请只提供公开 ID，不要提供 Token/Session/Cookie；含 30 天质保；请只提供公开账号信息，不要提供 Token/Session/Cookie",
       "quote_date": "2026-11-21",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/chatgpt/"
     },
     {
@@ -150,7 +150,7 @@
       "delivery": "充自己账号",
       "note": "",
       "quote_date": "2026-11-21",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
@@ -180,7 +180,7 @@
       "delivery": "充自己账号",
       "note": "",
       "quote_date": "2026-11-21",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
@@ -195,7 +195,7 @@
       "delivery": "充自己账号",
       "note": "请只提供公开 ID，不要提供 Token/Session/Cookie；iOS 渠道；可用 Claude UID 自助充值，无需账号密码（店铺推荐的 SK 方式需提交 sessionKey，不建议）",
       "quote_date": "2026-11-21",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
@@ -210,7 +210,7 @@
       "delivery": "充自己账号",
       "note": "官方礼品卡卡密，发货后自行兑换到自己账号；店铺写明「无任何质保」",
       "quote_date": "2026-11-19",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
@@ -225,7 +225,7 @@
       "delivery": "充自己账号",
       "note": "请只提供公开 ID，不要提供 Token/Session/Cookie；请只提供公开 ID / 邮箱，不要提供 Token/Session/Cookie（mik 2026-10-31）",
       "quote_date": "2026-11-19",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
@@ -240,7 +240,7 @@
       "delivery": "充自己账号",
       "note": "质保版；请只提供公开 ID，不要提供 Token/Session/Cookie；质保版：含 30 天订阅质保（原价 ¥1080）；请只提供公开 ID / 邮箱，不要提供 Token/Session/Cookie",
       "quote_date": "2026-11-20",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
@@ -255,7 +255,7 @@
       "delivery": "充自己账号",
       "note": "请只提供公开 ID，不要提供 Token/Session/Cookie；旧档位 Max 20x（官方现为 Ultra 10x），不计起价；iOS 渠道；可用 Claude UID 自助充值，无需账号密码（店铺推荐的 SK 方式需提交 sessionKey，不建议）",
       "quote_date": "2026-11-21",
-      "historical": false,
+      "historical": true,
       "source_url": "https://daichongbijia.com/claude/"
     },
     {
